@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a third-year Computer Science student (L3) at **42 and ISPM**, passionate about programming, software engineering, and digital creation.
+I'm a third-year Computer Science student (L3), passionate about programming, software engineering, and digital creation.
 
 I enjoy understanding how systems work, solving complex problems, and transforming ideas into functional applications.
 
