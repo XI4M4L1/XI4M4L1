@@ -8,7 +8,7 @@
 **Computer Science Student | Software Developer | Aspiring Game Developer**
 
 <a href="https://github.com/XIAMALIFF">
-  <img src="https://img.shields.io/badge/GitHub-XIAMALIFF-181717?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/GitHub-XI4M4L1-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="mailto:xiamali@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -121,15 +121,15 @@ As my projects become ready for public release, I'll showcase them here.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=XIAMALIFF&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=XI4M4L1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="49%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XIAMALIFF&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XI4M4L1&layout=compact&theme=tokyonight&hide_border=true" width="49%" />
 
 </div>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=XIAMALIFF&theme=tokyonight&hide_border=true" width="70%" />
+<img src="https://streak-stats.demolab.com?user=XI4M4L1&theme=tokyonight&hide_border=true" width="70%" />
 
 </div>
 
@@ -172,7 +172,7 @@ I'm always ready to challenge myself, learn from my mistakes, and turn my curios
 </a>
 
 <a href="https://github.com/XIAMALIFF">
-  <img src="https://img.shields.io/badge/GitHub-XIAMALIFF-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-XI4M4L1-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <a href="https://www.instagram.com/__xia_mali__/">
