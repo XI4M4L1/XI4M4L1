@@ -168,7 +168,7 @@ I'm always ready to challenge myself, learn from my mistakes, and turn my curios
 <div align="center">
 
 <a href="mailto:xiamali@gmail.com">
-  <img src="https://img.shields.io/badge/Email-xiamali%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-xiamalixl%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://github.com/XIAMALIFF">
