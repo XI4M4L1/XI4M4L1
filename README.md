@@ -10,7 +10,7 @@
 <a href="https://github.com/XI4M4L1">
   <img src="https://img.shields.io/badge/GitHub-XI4M4L1-181717?style=for-the-badge&logo=github" />
 </a>
-<a href="https://portofolio-8nao9ok01-xi4m4l1.vercel.app">
+<a href="https://portofolio-9rtwra6k9-xi4m4l1.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-ff8d21?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="mailto:xi4m4l1@gmail.com">
@@ -23,7 +23,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a third-year Computer Science student (L3), based in Madagascar.
+I'm a third-year Computer Science student (L3) at **42 and ISPM**, based in Madagascar.
 
 I'm passionate about programming, software engineering, web development, and digital creation. I enjoy understanding how systems work, solving problems, and transforming ideas into functional applications.
 
@@ -31,7 +31,7 @@ I'm particularly interested in the intersection of technology and creativity. Fr
 
 I'm currently a beginner in game development, learning about gameplay mechanics, game logic, and interactive systems while continuously improving my programming skills.
 
-- 🎓 Computer Science Student
+- 🎓 Computer Science Student — L3 at 42 & ISPM
 - 🌍 Based in Madagascar
 - 💻 Interested in software engineering and web development
 - 🎮 Exploring game development and interactive experiences
@@ -46,7 +46,7 @@ I'm currently a beginner in game development, learning about gameplay mechanics,
 
 <div align="center">
 
-<a href="https://portofolio-8nao9ok01-xi4m4l1.vercel.app">
+<a href="https://portofolio-9rtwra6k9-xi4m4l1.vercel.app/">
   <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-ff8d21?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
