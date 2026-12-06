@@ -10,7 +10,7 @@
 <a href="https://github.com/XI4M4L1">
   <img src="https://img.shields.io/badge/GitHub-XI4M4L1-181717?style=for-the-badge&logo=github" />
 </a>
-<a href="https://portofolio-9rtwra6k9-xi4m4l1.vercel.app/">
+<a href="https://portofolio-q2epd3jrr-xi4m4l1.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-ff8d21?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="mailto:xi4m4l1@gmail.com">
@@ -46,7 +46,7 @@ I'm currently a beginner in game development, learning about gameplay mechanics,
 
 <div align="center">
 
-<a href="https://portofolio-9rtwra6k9-xi4m4l1.vercel.app/">
+<a href="https://portofolio-q2epd3jrr-xi4m4l1.vercel.app/">
   <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-ff8d21?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
