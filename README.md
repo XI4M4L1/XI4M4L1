@@ -84,7 +84,7 @@ I'm always ready to challenge myself, learn from my mistakes, and turn curiosity
 📫 Connect With Me
 <div align="center"><a href="mailto:xiamalixl@gmail.com"><img src="https://img.shields.io/badge/Email-xiamalixl%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/XI4M4L1"><img src="https://img.shields.io/badge/GitHub-XI4M4L1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.instagram.com/__xia_mali__/"><img src="https://img.shields.io/badge/Instagram-__xia__mali__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="[https://www.instagram.com/__xia_mali__/](https://www.instagram.com/___xia__mali___/)"><img src="https://img.shields.io/badge/Instagram-__xia__mali__-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 <a href="https://web.facebook.com/XScyther.new"><img src="https://img.shields.io/badge/Facebook-Xia_Mali-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 </div><div align="center">Thanks for visiting my profile!
 Feel free to explore my portfolio, connect with me, or collaborate on interesting projects.
