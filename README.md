@@ -23,7 +23,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a third-year Computer Science student (L3) at **42 and ISPM**, based in Madagascar.
+I'm a third-year Computer Science student (L3), based in Madagascar.
 
 I'm passionate about programming, software engineering, web development, and digital creation. I enjoy understanding how systems work, solving problems, and transforming ideas into functional applications.
 
@@ -31,7 +31,7 @@ I'm particularly interested in the intersection of technology and creativity. Fr
 
 I'm currently a beginner in game development, learning about gameplay mechanics, game logic, and interactive systems while continuously improving my programming skills.
 
-- 🎓 Computer Science Student — L3 at 42 & ISPM
+- 🎓 Computer Science Student
 - 🌍 Based in Madagascar
 - 💻 Interested in software engineering and web development
 - 🎮 Exploring game development and interactive experiences
